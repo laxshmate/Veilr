@@ -9,6 +9,7 @@ Partner Center の「ストア登録情報」に写す文。日本語（ja-JP）
 |------|----|
 | 名前 | Veilr（Partner Center で予約する） |
 | 価格 | 無料 |
+| 市場 | EU の 27 か国を除くすべて（2026-12-03 運営者の決定。事業者（trader）と申告し、EU では配らない。EU で配ると住所・電話・メールがストアのページに出るため） |
 | カテゴリ | 生産性（Productivity）。サブカテゴリなし |
 | 対応言語 | 日本語・英語（マニフェストの Resources と同じ） |
 | プライバシーポリシーの URL | https://laxshmate.com/legal/privacy |
