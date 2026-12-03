@@ -7,6 +7,7 @@ using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Threading;
 using Microsoft.Win32;
+using Veilr.Helpers;
 using Veilr.Models;
 using Veilr.Services;
 using Veilr.ViewModels;
@@ -425,7 +426,7 @@ public partial class SheetWindow : Window
             lines.AddRange(_profLog);
 
             string logPath = Path.Combine(
-                AppDomain.CurrentDomain.BaseDirectory, "capture-profile.log");
+                PackageInfo.DataDirectory, "capture-profile.log");
             File.WriteAllLines(logPath, lines);
         }
         catch { /* ignore */ }

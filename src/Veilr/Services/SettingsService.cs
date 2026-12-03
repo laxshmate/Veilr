@@ -1,5 +1,6 @@
 using System.IO;
 using System.Text.Json;
+using Veilr.Helpers;
 using Veilr.Models;
 
 namespace Veilr.Services;
@@ -8,8 +9,9 @@ public class SettingsService
 {
     public const string SettingsFileName = "Veilr_settings.json";
 
+    // Portable exe: next to the exe. Store (MSIX): %LOCALAPPDATA%\Veilr (the install folder is read-only)
     private static readonly string SettingsPath =
-        Path.Combine(AppDomain.CurrentDomain.BaseDirectory, SettingsFileName);
+        Path.Combine(PackageInfo.DataDirectory, SettingsFileName);
 
     private static readonly JsonSerializerOptions JsonOptions = new()
     {
@@ -39,6 +41,7 @@ public class SettingsService
         try
         {
             var json = JsonSerializer.Serialize(Settings, JsonOptions);
+            Directory.CreateDirectory(Path.GetDirectoryName(SettingsPath)!);
             File.WriteAllText(SettingsPath, json);
         }
         catch

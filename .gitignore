@@ -37,3 +37,6 @@ debug-capture.png
 
 ## Test outputs
 tests/**/test-*-output.png
+
+## Microsoft Store（MSIX）の出力
+packaging/out/
